@@ -1,4 +1,4 @@
-<img width="1280" height="717" alt="image" src="https://github.com/user-attachments/assets/7b125390-4d99-46ac-a497-98083e91f029" /><img width="1280" height="717" alt="image" src="https://github.com/user-attachments/assets/4b55945c-c738-4402-9043-c4be72dc79b3" /># CONTROL LED BRIGHTNESS USING PWM AND POTENTIOMETER
+
 
 ## EXP 1(B) CONTROL LED BRIGHTNESS USING PWM AND POTENTIOMETER
 
